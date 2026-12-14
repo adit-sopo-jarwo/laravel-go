@@ -2,8 +2,6 @@ module app
 
 go 1.27
 
-ignore ./node_modules
-
 require go.laravel.com v0.1.1
 
 require (
