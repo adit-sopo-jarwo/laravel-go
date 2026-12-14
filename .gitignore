@@ -1,6 +1,7 @@
 /app
 /node_modules
 /.vite
+/.gocache
 /public/build
 /public/hot
 /bootstrap/ssr

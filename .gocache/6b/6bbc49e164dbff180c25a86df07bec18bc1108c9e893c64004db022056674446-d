@@ -1,9 +1,0 @@
-./assets.go
-./channels.go
-./constraint.go
-./limits.go
-./pattern.go
-./resource.go
-./router.go
-./static.go
-./table.go

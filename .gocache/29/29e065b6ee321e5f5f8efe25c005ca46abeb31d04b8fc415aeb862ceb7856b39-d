@@ -1,9 +1,0 @@
-./database.go
-./date.go
-./file.go
-./format.go
-./password.go
-./presence.go
-./rule.go
-./size.go
-./text.go

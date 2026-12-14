@@ -1,9 +1,0 @@
-./assets.go
-./auth.go
-./feature.go
-./format.go
-./forms.go
-./lists.go
-./markup.go
-./pagination.go
-./view.go

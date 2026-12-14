@@ -1,6 +1,0 @@
-./aws.go
-./chain.go
-./profile.go
-./region.go
-./signer.go
-./sts.go

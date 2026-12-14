@@ -1,4 +1,0 @@
-./database.go
-./migration.go
-./session.go
-./store.go

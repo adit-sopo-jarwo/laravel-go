@@ -1,8 +1,0 @@
-./attachment.go
-./email.go
-./mail.go
-./message.go
-./queue.go
-./text.go
-./tracing.go
-./transport.go

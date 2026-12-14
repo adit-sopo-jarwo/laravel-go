@@ -1,8 +1,0 @@
-./action.go
-./blocks.go
-./bot.go
-./check.go
-./install.go
-./message.go
-./route.go
-./text.go

@@ -1,7 +1,0 @@
-./context.go
-./file.go
-./local.go
-./readthrough.go
-./s3.go
-./storage.go
-./transfer.go
