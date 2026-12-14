@@ -1,0 +1,8 @@
+./console.go
+./editor.go
+./markup.go
+./menu.go
+./palette.go
+./progress.go
+./prompt.go
+./signals_windows.go

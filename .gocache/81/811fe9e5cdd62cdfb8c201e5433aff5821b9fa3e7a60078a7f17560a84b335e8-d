@@ -1,0 +1,7 @@
+./engine.go
+./filter.go
+./query.go
+./search.go
+./semantic.go
+./sync.go
+./tags.go

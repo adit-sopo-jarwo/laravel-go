@@ -1,0 +1,5 @@
+./check.go
+./feature.go
+./features.go
+./migration.go
+./store.go

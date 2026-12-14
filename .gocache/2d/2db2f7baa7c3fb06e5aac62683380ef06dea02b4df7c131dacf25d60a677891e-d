@@ -1,0 +1,6 @@
+./0001_01_01_000000_create_users_table.go
+./0001_01_01_000001_create_cache_table.go
+./0001_01_01_000002_create_jobs_table.go
+./2026_12_04_000000_create_products_table.go
+./2026_12_09_000000_create_loans_table.go
+./migrations.go

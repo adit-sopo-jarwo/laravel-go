@@ -1,0 +1,40 @@
+import { Link } from '@inertiajs/react';
+
+import laravel from '../../images/laravel.svg';
+
+interface Props {
+    laravelVersion: string;
+}
+
+const docs = 'https://laravel.com/go/docs';
+
+export default function Welcome({ laravelVersion }: Props) {
+    return (
+        <>
+            <div className="relative flex min-h-screen flex-col items-center justify-center overflow-hidden bg-white text-[#706f6c]">
+                <h1 className="relative z-10 text-center text-5xl font-bold tracking-tight text-zinc-800 sm:text-6xl">
+                    Laravel for Go
+                </h1>
+                <Link href="/products" className="relative z-10 mt-8 rounded-lg bg-zinc-800 px-5 py-3 text-white">
+                    Kelola produk
+                </Link>
+
+                <footer className="absolute inset-x-0 bottom-6 flex items-center justify-center gap-4">
+                    <img
+                        src={laravel}
+                        alt="Laravel"
+                        title={`Laravel for Go v${laravelVersion}`}
+                        className="h-6 w-auto opacity-65"
+                    />
+                    <a
+                        href={docs}
+                        target="_blank"
+                        className="font-medium text-zinc-450 underline decoration-zinc-500/30 underline-offset-4 transition hover:decoration-zinc-500 text-[11px]"
+                    >
+                        Documentation
+                    </a>
+                </footer>
+            </div>
+        </>
+    );
+}

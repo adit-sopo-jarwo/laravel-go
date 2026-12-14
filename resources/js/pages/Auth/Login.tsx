@@ -1,0 +1,5 @@
+import { Form as InertiaForm } from '@inertiajs/react';
+
+export default function Login() {
+    return <main className="mx-auto max-w-md px-6 py-16 text-slate-900"><h1 className="text-3xl font-bold">Login</h1><p className="mt-2 text-slate-500">Masuk untuk mengajukan peminjaman barang.</p><InertiaForm action="/login" method="post" className="mt-8 space-y-5">{({ errors, processing }) => <><div><label htmlFor="email" className="mb-1 block font-medium">Email</label><input id="email" name="email" type="email" required className="w-full rounded-lg border border-slate-300 px-3 py-2" />{errors.email && <p className="mt-1 text-sm text-red-600">{errors.email}</p>}</div><div><label htmlFor="password" className="mb-1 block font-medium">Password</label><input id="password" name="password" type="password" required className="w-full rounded-lg border border-slate-300 px-3 py-2" />{errors.password && <p className="mt-1 text-sm text-red-600">{errors.password}</p>}</div><button disabled={processing} className="rounded-lg bg-slate-900 px-5 py-2 text-white">{processing ? 'Masuk...' : 'Masuk'}</button></>}</InertiaForm></main>;
+}
